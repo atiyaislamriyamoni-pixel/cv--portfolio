@@ -104,7 +104,7 @@ export function HeroSection() {
             <div className="relative aspect-[3/4] w-full overflow-hidden rounded-[26.5px] bg-[#18181D]">
               {!imgError ? (
                 <img
-                  src="./atiya.jpeg"
+                  src="./assets/atiya.jpeg"
                   alt={PROFILE.portraitAlt}
                   referrerPolicy="no-referrer"
                   onError={() => setImgError(true)}
